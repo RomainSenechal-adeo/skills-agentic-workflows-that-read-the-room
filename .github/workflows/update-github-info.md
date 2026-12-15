@@ -27,6 +27,7 @@ network:
     - github.com
 safe-outputs:
   create-pull-request:
+    title-prefix: "[Mona] "
     draft: false
     allowed-files:
       - site/content/github-info.md
@@ -54,7 +55,8 @@ For each scheduled or manually requested run:
    there is no useful verified change to make, call `noop` with a brief reason.
 6. When the file has a useful change and no equivalent open pull request exists,
    use the configured `create-pull-request` safe output to open one for Mona's
-   review. Summarize the changes and link the supporting Blog or Changelog
+   review. Use a pull request title that mentions Mona or GitHub Info, for
+   example "Update Mona's GitHub Info". Summarize the changes and link the supporting Blog or Changelog
    sources in the PR description.
 
 Do not modify other files, write directly to the repository, or merge the pull

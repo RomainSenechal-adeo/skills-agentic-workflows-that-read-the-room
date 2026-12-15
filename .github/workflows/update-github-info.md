@@ -25,6 +25,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[Mona] "
@@ -38,14 +39,16 @@ safe-outputs:
 For each scheduled or manually requested run:
 
 1. Read `notes/mona-notes.md` and `site/content/github-info.md`.
-2. Use web fetch to read both https://github.blog/latest/ and https://github.blog/changelog/.
-   Use only information verified on those pages. If either page cannot be fetched
+2. Use web fetch to read https://github.blog/latest/,
+   https://github.blog/changelog/, and the Awesome Copilot workflows page at
+   https://awesome-copilot.github.com/workflows/.
+   Use only information verified on those pages. If any page cannot be fetched
    or its relevant details cannot be verified, report the run incomplete and do
    not propose changes.
 3. Select only recent updates that are useful to developers learning GitHub,
    especially collaboration, Copilot, or GitHub Actions. Keep summaries short
    and practical. Include a direct source link for every update derived from
-   the Blog or Changelog; include its publication date when available. Do not
+   the Blog, Changelog, or Awesome Copilot workflows; include its publication date when available. Do not
    invent details or repeat an update already represented on the page.
 4. Update only `site/content/github-info.md`, preserving its existing purpose
    and organization. Keep the themes accurate and current, and include only
@@ -56,8 +59,8 @@ For each scheduled or manually requested run:
 6. When the file has a useful change and no equivalent open pull request exists,
    use the configured `create-pull-request` safe output to open one for Mona's
    review. Use a pull request title that mentions Mona or GitHub Info, for
-   example "Update Mona's GitHub Info". Summarize the changes and link the supporting Blog or Changelog
-   sources in the PR description.
+   example "Update Mona's GitHub Info". Summarize the changes and    link the supporting Blog, Changelog, or
+      Awesome Copilot sources in the PR description.
 
 Do not modify other files, write directly to the repository, or merge the pull
 request. Never create a PR from incomplete or unverified evidence.
